@@ -94,7 +94,7 @@ The model achieved the following performance on the validation dataset:
 | **Precision** | **0.598** |
 | **Recall** | **0.514** |
 | **F1-Score** | **0.553** |
-| **mAP@50** | **0.540** |
+| **mAP@50** | **0.57** |
 | **mAP@50–95** | **0.281** |
 
 These results demonstrate that the fine-tuned YOLO model is capable of detecting and classifying different types of road damage from images.
